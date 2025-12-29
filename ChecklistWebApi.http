@@ -1,0 +1,6 @@
+@ChecklistWebApi_HostAddress = http://localhost:5198
+
+GET {{ChecklistWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
